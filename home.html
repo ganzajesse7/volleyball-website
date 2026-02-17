@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Volleyball Pro - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🏐 Volleyball Pro</div>
+    <div>
+        <a href="home.html">Home</a>
+        <a href="rules.html">Rules</a>
+        <a href="contact.html">Contact</a>
+        <button class="toggle-btn" onclick="toggleMode()">🌙</button>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Volleyball Pro</h1>
+        <p>Volleyball is a sport played by two teams on a playing court divided by a net.
+There are different versions available for specific circumstances in order to
+offer the versatility of the game to everyone.
+The object of the game is to send the ball over the net in order to ground it on
+the opponent’s court, and to prevent the same effort by the opponent. The
+team has three hits for returning the ball (in addition to the block contact).
+The ball is put in play with a service: hit by the server over the net to the
+opponents. The rally continues until the ball is grounded on the playing court,
+goes “out” or a team fails to return it properly.
+In Volleyball, the team winning a rally scores a point (Rally Point System).
+When the receiving team wins a rally, it gains a point and the right to serve,
+and its players rotate one position clockwise.
+        </p>
+    </div>
+</header>
+
+
+    <section>
+    <h2>About Volleyball</h2>
+
+    <div class="slideshow-container">
+
+        <div class="slide fade">
+            <img src="block.jpg">
+        </div>
+
+        <div class="slide fade">
+            <img src="spike.jpg">
+        </div>
+
+        <div class="slide fade">
+            <img src="volley.jpg">
+        </div>
+
+        <!-- Buttons -->
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+
+    </div>
+        <p>
+        Volleyball is a team sport played by two teams of six players separated by a net.
+        The aim is to score points by sending the ball over the net and grounding it
+        on the opponent's court.
+    </p>
+    </section>
+
+<script>
+function toggleMode() {
+    let body = document.body;
+    body.classList.toggle("dark");
+    body.classList.toggle("light");
+
+    // Save mode
+    if (body.classList.contains("dark")) {
+        localStorage.setItem("theme", "dark");
+    } else {
+        localStorage.setItem("theme", "light");
+    }
+}
+
+// Load saved theme
+window.onload = function() {
+    let savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+        document.body.classList.add(savedTheme);
+    } else {
+        document.body.classList.add("light");
+    }
+};
+</script>
+
+<footer>
+    <p>&copy; 2026 Volleyball Pro | Designed by Jesse</p>
+</footer>
+
+</body>
+</html>

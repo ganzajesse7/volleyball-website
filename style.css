@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    transition:0.4s;
+}
+
+/* LIGHT MODE */
+body.light{
+    background:#f4f6f9;
+    color:#222;
+}
+
+/* DARK MODE */
+body.dark{
+    background:#121212;
+    color:white;
+}
+
+/* NAVIGATION */
+nav{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+.toggle-btn{
+    margin-left:20px;
+    padding:6px 12px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* HERO */
+.hero{
+    height:80vh;
+    background:url('https://images.unsplash.com/photo-1603297631957-3f1b3e76aa87') no-repeat center center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:10px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 40px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.page-section{
+    padding:100px 40px;
+}
+
+section img{
+    width:100%;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+/* FORM */
+form{
+    display:flex;
+    flex-direction:column;
+    margin-top:20px;
+}
+
+input, textarea{
+    padding:10px;
+    margin-bottom:15px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:12px;
+    border:none;
+    background:#1e90ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0d6efd;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Volleyball Pro - Rules</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🏐 Volleyball Pro</div>
+    <div>
+        <a href="home.html">Home</a>
+        <a href="rules.html">Rules</a>
+        <a href="contact.html">Contact</a>
+        <button class="toggle-btn" onclick="toggleMode()">🌙</button>
+    </div>
+</nav>
+
+<section class="page-section">
+    <h2>Rules & Regulations</h2>
+    <img src="">
+    <ul>
+        <li>Each team has 6 players.</li>
+        <li>Best of 5 sets per match.</li>
+        <li>25 points per set (win by 2).</li>
+        <li>Maximum 3 touches per team.</li>
+        <li>No double consecutive hits.</li>
+        <li>Players rotate after winning serve.</li>
+    </ul>
+    <hr>
+    <p>For a full copy of volleyball rules visit here</p>
+    <a href="https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf">Full volleyball rules</a>
+</section>
+<script>
+function toggleMode() {
+    let body = document.body;
+    body.classList.toggle("dark");
+    body.classList.toggle("light");
+
+    // Save mode
+    if (body.classList.contains("dark")) {
+        localStorage.setItem("theme", "dark");
+    } else {
+        localStorage.setItem("theme", "light");
+    }
+}
+
+// Load saved theme
+window.onload = function() {
+    let savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+        document.body.classList.add(savedTheme);
+    } else {
+        document.body.classList.add("light");
+    }
+};
+</script>
+
+<footer>
+    <p>&copy; 2026 Volleyball Pro | Designed by Jesse</p>
+</footer>
+
+</body>
+</html>
